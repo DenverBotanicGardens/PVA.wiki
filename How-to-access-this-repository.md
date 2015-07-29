@@ -8,11 +8,18 @@ In the Git BASH command line I first clone the repository to a local location on
 ##Clone, Pull, and Push!!   
 
 
-###### Clone using GitBash
-     pwd - to print working directory, where you are pointed on your computer
-     cd /p/FolderForRepository  - to point to the folder you created for the repository in your P drive
-     git clone https://github.com/DenverBotanicGardens/PVA.git 
-     # If you'd like to clone the repository and name the folder where you'd like all the files you may do so after the url
+###### Clone using GitBash   
+To print working directory, where you are pointed on your computer    
+
+     pwd     
+
+Point to the folder you created for the repository in your P drive   
+
+     cd /p/FolderForRepository 
+     git clone https://github.com/DenverBotanicGardens/PVA.git    
+
+If you'd like to clone the repository and name the folder where you'd like all the files you may do so after the url   
+
      git clone https://github.com/DenverBotanicGardens/PVA.git PVAforAsMi
       
 
