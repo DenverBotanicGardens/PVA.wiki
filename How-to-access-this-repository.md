@@ -18,7 +18,7 @@ Point to the folder you created for the repository in your P drive
      cd /p/FolderForRepository 
      git clone https://github.com/DenverBotanicGardens/PVA.git    
 
-If you'd like to clone the repository and name the folder where you'd like all the files you may do so after the url   
+If you'd like to clone the repository and name the folder where you'd like all the files, you may do so after the url   
 
      git clone https://github.com/DenverBotanicGardens/PVA.git PVAforAsMi
       
@@ -28,6 +28,12 @@ If you'd like to clone the repository and name the folder where you'd like all t
 You can back out of folders using    
 
      cd ..       
+
+
+####### Starting your own repository
+You'll make a folder on your computer, point to is (cd /p/foldername/foldername) and initialize the repository
+
+     git init  
 
 
 ###### Push and Pull
