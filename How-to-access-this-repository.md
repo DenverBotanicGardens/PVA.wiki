@@ -7,6 +7,8 @@ In the Git BASH command line I first clone the repository to a local location on
 
 ##Clone, Pull, and Push!!   
 
+
+###### Within GitBash
      pwd - to print working directory, where you are pointed on your computer
      cd /p/FolderForRepository  - to point to the folder you created for the repository in your P drive
      git clone https://github.com/DenverBotanicGardens/PVA.git 
