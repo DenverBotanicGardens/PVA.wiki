@@ -34,10 +34,33 @@ You can back out of folders using
 ####### Starting your own repository
 You'll make a folder on your computer, point to it (cd /p/foldername/foldername) and initialize the repository
 
-     git init  
+     git init   
+
+Add a remote alias to use instead of the URL type git remote add, the name you pick, and then the URL.
+
+    git remote add AliasName https://github.com/....
+
+Check remote name
+
+     git remote
 
 
-###### Push and Pull
+Check remote URL     
+
+     git remote -v     
+
+Add files you've created/added to your folder on your computer
+
+     git add . 
+     git status    
+     git commit -m "message about this commit"
+     git push AliasName master    
+
+
+You'll then need to type in your GitHub username and password to push to the repository
+
+
+###### Push and Pull for existing repository
 Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
 
 First you will want to see what all you've changed by asking for git status     
@@ -50,7 +73,7 @@ If you haven't made any changes it will say something about nothing to commit, d
      git add .     
 
 
-The period will add everything that's new. It should all list. You could also type out a specific file to add instead of the period. This stage just gets the files ready to push to the repository. You still need to commit and push. In these steps it will check for any conflict and will show you where in the file more than one person made a change. You'll have a chance to pick which change stays and which goes before you push. First you commit with a message "-m". Then you'll push. But to make sure you are pushing to the correct repository, check the URL with:     
+The period will add everything that's new. It should all list. You could also type out a specific file to add instead of the period. This stages the files to push to the repository. You still need to commit and push. In these steps it will check for any conflict and will show you where in the file more than one person made a change. You'll have a chance to pick which change stays and which goes before you push. First you commit with a message "-m". Then you'll push. To see which repository you are dealing with, check the URL with:     
 
            
      git remote -v
