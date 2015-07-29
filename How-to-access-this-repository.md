@@ -23,6 +23,7 @@ If you'd like to clone the repository and name the folder where you'd like all t
      git clone https://github.com/DenverBotanicGardens/PVA.git PVAforAsMi
       
 
+Now that you've cloned the 
 
 ###### Too far into your folders? 
 You can back out of folders using    
@@ -31,7 +32,7 @@ You can back out of folders using
 
 
 ####### Starting your own repository
-You'll make a folder on your computer, point to is (cd /p/foldername/foldername) and initialize the repository
+You'll make a folder on your computer, point to it (cd /p/foldername/foldername) and initialize the repository
 
      git init  
 
