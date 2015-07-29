@@ -16,6 +16,13 @@ In the Git BASH command line I first clone the repository to a local location on
      git clone https://github.com/DenverBotanicGardens/PVA.git PVAforAsMi
       
 
+
+###### Too far into your folders? 
+You can back out of folders using    
+
+     cd ..       
+
+
 ###### Push and Pull
 Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
 
