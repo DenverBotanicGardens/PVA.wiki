@@ -7,4 +7,4 @@ In the Git BASH command line I first clone the repository to a local location on
 
 ##Clone, Pull, and Push!!   
 
-     `pwd #"print working directory"`  
+     pwd #"print working directory"  
