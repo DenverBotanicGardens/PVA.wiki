@@ -8,10 +8,29 @@ In the Git BASH command line I first clone the repository to a local location on
 ##Clone, Pull, and Push!!   
 
 
-###### Within GitBash
+###### Clone using GitBash
      pwd - to print working directory, where you are pointed on your computer
      cd /p/FolderForRepository  - to point to the folder you created for the repository in your P drive
      git clone https://github.com/DenverBotanicGardens/PVA.git 
      # If you'd like to clone the repository and name the folder where you'd like all the files you may do so after the url
      git clone https://github.com/DenverBotanicGardens/PVA.git PVAforAsMi
       
+
+###### Push and Pull
+Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
+
+First you will want to see what all you've changed by asking for git status     
+
+      git status    
+
+
+If you haven't made any changes it will say something about nothing to commit, dir clean. If you've made changes, it will list those files. If you've made changes or add a whole new file, you'll want to stage these for a push. 
+
+     git add .     
+
+
+The period will add everything that's new. It should all list. You could also type out a specific file to add instead of the period. This stage just gets the files ready to push to the repository. You still need to commit and push. In these steps it will check for any conflict and will show you where in the file more than one person made a change. You'll have a chance to pick which change stays and which goes before you push. First you commit with a message "-m". Then you'll push. But to make sure you are pushing to the correct repository, check the URL with:     
+
+           
+     git remote -v
+     git commit -m "The stage-based function was updated"
