@@ -80,3 +80,5 @@ The period will add everything that's new. It should all list. You could also ty
            
      git remote -v
      git commit -m "The stage-based function was updated"
+     git push
+
