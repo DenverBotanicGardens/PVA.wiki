@@ -65,7 +65,7 @@ You'll then need to type in your GitHub username and password to push to the rep
 ###### Push and Pull for existing repository
 Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
 
-We want to know that it was you who pushed to a repository so set your name in GitBash by putting your name in the carrots instead of "name"
+We want to know that it was you who pushed to a repository so set your name in GitBash by putting your name in place of the carrots
 
      git config --global user.name <name>
 
@@ -101,7 +101,7 @@ Then you initialise the repository if you did not already do so when creating a 
 
        git init
 
-You'll need a repository in GitHub to hold all the great code and results
+You'll need a repository in GitHub to hold all the great code and results. In the upper right of the main Denver Botanic Gardens page click the green + New repository button. This will give you the URL for your new repository. 
 
 
 
