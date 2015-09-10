@@ -65,6 +65,10 @@ You'll then need to type in your GitHub username and password to push to the rep
 ###### Push and Pull for existing repository
 Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
 
+We want to know that it was you who pushed to a repository so set your name in GitBash by putting your name in the carrots instead of "name"
+
+     git config --global user.name <name>
+
 First you will want to see what all you've changed by asking for git status     
 
       git status    
@@ -81,4 +85,28 @@ The period will add everything that's new. It should all list. You could also ty
      git remote -v
      git commit -m "The stage-based function was updated"
      git push
+
+
+
+When there are spaces in the directory on your computer you will need to put a backslash (\) before each space. 
+
+       cd /q/Research/All_Projects_by_Species/Corispermum_navicula/R\ code\ CoNa/Corispermum
+
+
+If you have initialized a repository on your local machine before making a repository on GitHub you must go to your project
+
+       cd /q/Research/All_Projects_by_Species/Corispermum_navicula/R\ code\ CoNa/Corispermum
+
+Then you initialise the repository if you did not already do so when creating a new project in RStudio
+
+       git init
+
+You'll need a repository in GitHub to hold all the great code and results
+
+
+
+
+
+
+
 
