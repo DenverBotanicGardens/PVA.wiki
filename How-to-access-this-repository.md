@@ -104,6 +104,7 @@ Then you initialise the repository if you did not already do so when creating a 
 You'll need a repository in GitHub to hold all the great code and results. In the upper right of the main Denver Botanic Gardens page click the green + New repository button. This will give you the URL for your new repository.
 
          git remote add origin <url>
+         git push -u origin master
 
 
 Then you add ., commit -m, and push....
