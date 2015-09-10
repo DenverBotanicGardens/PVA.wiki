@@ -101,9 +101,12 @@ Then you initialise the repository if you did not already do so when creating a 
 
        git init
 
-You'll need a repository in GitHub to hold all the great code and results. In the upper right of the main Denver Botanic Gardens page click the green + New repository button. This will give you the URL for your new repository. 
+You'll need a repository in GitHub to hold all the great code and results. In the upper right of the main Denver Botanic Gardens page click the green + New repository button. This will give you the URL for your new repository. You can put whatever name you'd like in place of the <name>.
+
+         git remote add <name> <url>
 
 
+Then you add ., commit -m, and push....
 
 
 
