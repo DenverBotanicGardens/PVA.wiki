@@ -11,6 +11,7 @@ In the Git BASH command line I first clone the repository to a local location on
 Version control in git is not set up to actually handle word documents so well (google docs has a version control) but there is a solution to use git for word docs...    
 
 Use Pandoc to convert Word documents into markdown so you can review revisions by word (instead of by line).    
+Download Pandoc     
 
        # .gitattributes file in root folder of your git project
        *.docx diff=pandoc
