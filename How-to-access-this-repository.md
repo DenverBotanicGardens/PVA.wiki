@@ -5,14 +5,22 @@ I've been using Rstudio. It's nice. <https://www.rstudio.com/>
 I use GitBash <https://msysgit.github.io/> as the command line version (but you could download the GUI if that is easier).   
 
 In the Git BASH command line I first clone the repository to a local location on my machine. I've used the P drive. Since this is all held on GitHub it probably shouldn't be on a shared drive since you want to pull and push changes from your personal copy.    
-
+    
+###Microsoft word is a little different    
 ###### Using Microsoft Word with git    
 Version control in git is not set up to actually handle word documents so well (google docs has a version control) but there is a solution to use git for word docs...    
 
 Use Pandoc to convert Word documents into markdown so you can review revisions by word (instead of by line).    
 
        # .gitattributes file in root folder of your git project
-       *.docx diff=pandoc    
+       *.docx diff=pandoc
+      
+       # .gitconfig file in your home folder
+       [diff "pandoc"]
+         textconv=pandoc --to=markdown
+         prompt = false
+       [alias]
+         wdiff = diff --word-diff=color --unified=1
     
 
 
