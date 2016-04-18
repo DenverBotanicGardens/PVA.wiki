@@ -6,7 +6,8 @@ I use GitBash <https://msysgit.github.io/> as the command line version (but you 
 
 In the Git BASH command line I first clone the repository to a local location on my machine. I've used the P drive. Since this is all held on GitHub it probably shouldn't be on a shared drive since you want to pull and push changes from your personal copy.   
 
-To update R:   
+To update R:    
+       
     # installing/loading the package:    
     if(!require(installr)) {     
     install.packages("installr"); require(installr)} #load / install+load installr    
