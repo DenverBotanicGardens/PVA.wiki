@@ -4,7 +4,18 @@ I've been using Rstudio. It's nice. <https://www.rstudio.com/>
 
 I use GitBash <https://msysgit.github.io/> as the command line version (but you could download the GUI if that is easier).   
 
-In the Git BASH command line I first clone the repository to a local location on my machine. I've used the P drive. Since this is all held on GitHub it probably shouldn't be on a shared drive since you want to pull and push changes from your personal copy.    
+In the Git BASH command line I first clone the repository to a local location on my machine. I've used the P drive. Since this is all held on GitHub it probably shouldn't be on a shared drive since you want to pull and push changes from your personal copy.   
+
+To update R:   
+    # installing/loading the package:
+    if(!require(installr)) {
+    install.packages("installr"); require(installr)} #load / install+load installr
+     
+    # using the package:
+    updateR() # this will start the updating process of your R installation.  It will check for newer versions, and if one is available, will guide you through the decisions you'd need to make.     
+     
+
+ 
     
 ###Microsoft word is a little different    
 ###### Using Microsoft Word with git    
