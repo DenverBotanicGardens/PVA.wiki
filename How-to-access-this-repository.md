@@ -13,7 +13,8 @@ To update R:
     install.packages("installr"); require(installr)} #load / install+load installr    
      
     # using the package:
-    updateR() # this will start the updating process of your R installation.  It will check for newer versions, and if one is available, will guide you through the decisions you'd need to make.     
+    updateR()       
+    # this will start the updating process of your R installation.  It will check for newer versions, and if one is available, will guide you through the decisions you'd need to make.          
      
 
  
