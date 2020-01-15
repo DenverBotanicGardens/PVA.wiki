@@ -93,7 +93,16 @@ Add files you've created/added to your folder on your computer
 
 You'll then need to type in your GitHub username and password to push to the repository
 
+I have accidentally tried to push files that are too big on an initial commit. When this happens, you'll need to undo the last commit and remove the large files. rm --cached and the file name will stage the giant file for removal but leave it on disk. Then need to commit the change with --amend to remove the file from the unpushed history.   
 
+     git update--ref -d HEAD     
+     git rm --cached -r    
+     git rm --cached _giant_filename_
+     git commit --amend -CHEAD      
+     git push     
+   
+
+  
 ###### Push and Pull for existing repository
 Once you've cloned the repository and made edits to any of the files you'll want to use the magic of version control to push your changes to the repository. However, someone else might have also made changes and you want to make sure they all match up!     
 
