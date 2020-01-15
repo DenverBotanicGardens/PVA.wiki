@@ -90,7 +90,10 @@ Add files you've created/added to your folder on your computer
      git commit -m "message about this commit"
      git push AliasName master    
 
+Make a readme file to explain the purpose of the repository. You'll have to edit this file in a text editor, save and push to your repository       
 
+     touch README.md      
+      
 You'll then need to type in your GitHub username and password to push to the repository
 
 I have accidentally tried to push files that are too big on an initial commit. When this happens, you'll need to undo the last commit and remove the large files. rm --cached and the file name will stage the giant file for removal but leave it on disk. Then need to commit the change with --amend to remove the file from the unpushed history.   
