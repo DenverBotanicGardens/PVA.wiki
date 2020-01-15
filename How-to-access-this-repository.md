@@ -97,7 +97,7 @@ I have accidentally tried to push files that are too big on an initial commit. W
 
      git update--ref -d HEAD     
      git rm --cached -r    
-     git rm --cached _giant_filename_
+     git rm --cached "giant_filename"
      git commit --amend -CHEAD      
      git push     
    
