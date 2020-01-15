@@ -101,6 +101,9 @@ I have accidentally tried to push files that are too big on an initial commit. W
      git commit --amend -CHEAD      
      git push     
    
+If you get a warning, "fatal: The current branch master has no upstream branch." then just commit and set the push to the current branch and remote as upstream:   
+
+     git push --set-upstream origin master     
 
   
 ###### Push and Pull for existing repository
